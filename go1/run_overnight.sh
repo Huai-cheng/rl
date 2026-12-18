@@ -9,7 +9,7 @@ case "${1:-start}" in
   start)
     if [ -n "$(running)" ]; then echo "Already running. Use: ./run_overnight.sh status"; exit 0; fi
     mkdir -p logs
-    setsid -f nohup .venv/bin/python -u src/run_all.py >> logs/run_all.log 2>&1
+    setsid -f nohup ../.venv/bin/python -u src/run_all.py >> logs/run_all.log 2>&1
     sleep 20
     if [ -n "$(running)" ]; then echo "STARTED. Progress: ./run_overnight.sh status"; tail -3 logs/run_all.log
     else echo "DID NOT START:"; tail -20 logs/run_all.log; fi ;;
