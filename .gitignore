@@ -1,0 +1,11 @@
+# outputs (per robot: go1/runs, go1/logs, humanoid/runs, humanoid/logs)
+runs/
+logs/
+__pycache__/
+*.pyc
+# downloaded papers (see docs/03_papers/INDEX.md for IDs)
+*.pdf
+*.pdf.tmp
+# nested clone with its own git history
+third_party/
+.venv/
